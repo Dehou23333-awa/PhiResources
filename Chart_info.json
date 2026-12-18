@@ -1,6 +1,6 @@
 {
-    "Version": 162,
-    "PhiVersion": "4.1.0.1",
+    "Version": 163,
+    "PhiVersion": "4.2.0",
     "Songs": {
         "Glaciaxion.SunsetRay": {
             "Name": "Glaciaxion",
@@ -57,7 +57,7 @@
                 "md5": "75e108f2c74a7132b1f270be718a2783"
             },
             "ill": {
-                "md5": "a0b32d87bd17f706a0bc4932c29d643d"
+                "md5": "203d6f5e6dd60bcb6c2568427d55fcf0"
             }
         },
         "Credits.Frums": {
@@ -584,7 +584,7 @@
                 "md5": "10cd7a191f30bc823c6cbee72ba454f5"
             },
             "ill": {
-                "md5": "ea0d43b72c35d1adc7e1e4e143170b7e"
+                "md5": "2b4ddc24c10bcba086c653d5fab8ba2d"
             }
         },
         "JunXionBetweenLifeAndDeathVIPMix.1N6Fs": {
@@ -1727,7 +1727,7 @@
                 "md5": "b7e8ab21dfd43af5decd0313ab2c0cbe"
             },
             "ill": {
-                "md5": "091308d2c692ccb7508c878946dd719c"
+                "md5": "3e0aa355875f29d4fd5bf5dd41e34623"
             }
         },
         "もぺもぺ.LeaF": {
@@ -7683,7 +7683,7 @@
             "Name": "Frozen Heart",
             "Composer": "A-39 / 沙包P",
             "illustrator": "山山奇",
-            "chapter": "Single",
+            "chapter": "Rizline",
             "previewTime": 41.6,
             "previewEndTime": 63.36,
             "EZ": {
@@ -9034,6 +9034,98 @@
                 "md5": "fc01b873f8b632c057ec2d91634e6b33"
             }
         },
+        "WrittenLines.Iris": {
+            "Name": "Written Lines",
+            "Composer": "Iris",
+            "illustrator": "山山奇 (Jimwaz modified)",
+            "chapter": "Rizline",
+            "previewTime": 2.91,
+            "previewEndTime": 26.19,
+            "EZ": {
+                "charter": "Akko",
+                "difficulty": "4.5",
+                "md5": "436bf13b101536f45e05ba07758dff8c"
+            },
+            "HD": {
+                "charter": "Su1fuR",
+                "difficulty": "9.5",
+                "md5": "4a5c793448ac99bf0be19ec5cef83485"
+            },
+            "IN": {
+                "charter": "Skuwo & Barbarianerman",
+                "difficulty": "14.7",
+                "md5": "9365bf841a7360389529bc1a9c69b2ac"
+            },
+            "music": {
+                "md5": "bd00cf01bd9d567beabbc893cce01f2e"
+            },
+            "ill": {
+                "md5": "4fb9467d13b256ab494e550d466ae93c"
+            }
+        },
+        "PierrotFixer.ルゼ": {
+            "Name": "Pierrot Fixer",
+            "Composer": "ルゼ",
+            "illustrator": "Rutumn (Jimwaz & Ctymax modified)",
+            "chapter": "Rizline",
+            "previewTime": 81.93,
+            "previewEndTime": 102.64,
+            "EZ": {
+                "charter": "真月",
+                "difficulty": "5.5",
+                "md5": "a0d8baf5a46dd3b21da2a0130cd0090e"
+            },
+            "HD": {
+                "charter": "Knight vs. Likey",
+                "difficulty": "12.8",
+                "md5": "df01e1860c75158dfcdf27181f395295"
+            },
+            "IN": {
+                "charter": "縦連打推し",
+                "difficulty": "16.6",
+                "md5": "068a71be0e41baad67e0e796756bd63a"
+            },
+            "music": {
+                "md5": "ddf171c44ff73da1eab212e69ef2e09e"
+            },
+            "ill": {
+                "md5": "1c196dd8f29e33339aab6f9f5a8c7086"
+            }
+        },
+        "NeverSayGoodbye.黒魔": {
+            "Name": "Never Say Goodbye",
+            "Composer": "黒魔",
+            "illustrator": "山山奇 feat. Jimwaz (Ctymax modified)",
+            "chapter": "Rizline",
+            "previewTime": 68.4,
+            "previewEndTime": 99.3,
+            "EZ": {
+                "charter": "Su1fuR",
+                "difficulty": "6.5",
+                "md5": "a9f1d8c2ccfdeb9fa56263a5ab014edd"
+            },
+            "HD": {
+                "charter": "咏歌",
+                "difficulty": "12.3",
+                "md5": "53f0ea905e951d5e133ff19a553ca168"
+            },
+            "IN": {
+                "charter": "人外侵略地球计划",
+                "difficulty": "16.4",
+                "md5": "08c2c1f554084afc521fc7a0323ffb00"
+            },
+            "AT": {
+                "charter": "Colorful Memories",
+                "difficulty": "17.4",
+                "md5": "16e0319538460f4ee58426c7b81986bb"
+            },
+            "music": {
+                "md5": "86353e29806870ce48bb07e46ebfccf9"
+            },
+            "ill": {
+                "md5": "cdd508e3a83755d0631e344d0848dd1d"
+            }
+        },
         "Poseidon.1112vsStar": {
             "Name": "Ποσειδών",
             "Composer": "1112 vs. Star＊",
@@ -9680,87 +9772,6 @@
         }
     },
     "OnlyAssets": {
-        "Aleph0.LeaF.0": {
-            "HD": {
-                "md5": "bea318dad3b44d480340282e66893be9"
-            },
-            "IN": {
-                "md5": "1b2d24cadcfc7470a025bfb61bec87c3"
-            },
-            "EZ": {
-                "md5": "d07feb80bd012c606d5d438df15f3e10"
-            },
-            "music": {
-                "md5": "373e270f928f5b0fa2e621e1db950e36"
-            },
-            "ill": {
-                "md5": "fb830d549f9a389e3b685dc8f7d80720"
-            }
-        },
-        "BreakThroughTheBarrier.lixound.0": {
-            "HD": {
-                "md5": "0fef73a21c6f604386b5eaef782eb2bc"
-            },
-            "IN": {
-                "md5": "2caea09e9ad440b903ccc9b784253e14"
-            },
-            "EZ": {
-                "md5": "1326f568e686d4977031eee4c493d2b7"
-            },
-            "music": {
-                "md5": "ae4d59c56e005f2a9895468c38dbc1a0"
-            },
-            "ill": {
-                "md5": "f8a1a0496668f0fbbf2552f3a1fe1f6a"
-            }
-        },
-        "Introduction": {
-            "EZ": {
-                "md5": "75a59c2d205d8809de9081729dd5a783"
-            }
-        },
-        "Random.SobremSilentroom.3": {
-            "HD": {
-                "md5": "9d242a7e6112f92e3160427e7dd6b89f"
-            },
-            "IN": {
-                "md5": "f8fd0235c6da0143b2053f9cff28e483"
-            },
-            "EZ": {
-                "md5": "4142a7e33aff60c2983527a9e716ec2f"
-            },
-            "music": {
-                "md5": "2a6505c2713e9ebfef5cda81538a38ef"
-            }
-        },
-        "Random.SobremSilentroom.6": {
-            "HD": {
-                "md5": "575e6c0c723a4ead202e0eb09e4c3b8f"
-            },
-            "IN": {
-                "md5": "425e741380d1249f4386ea15069a12f7"
-            },
-            "EZ": {
-                "md5": "35d21d4395a1c4f0df20fe9c0c953f53"
-            },
-            "music": {
-                "md5": "2c355b11b242cb78bd6b0afc6466e316"
-            }
-        },
-        "Random.SobremSilentroom.5": {
-            "HD": {
-                "md5": "b3e49e5a001f367e123c55cffabefe5c"
-            },
-            "IN": {
-                "md5": "95a51d49fd2f52d680220ee4b7395e39"
-            },
-            "EZ": {
-                "md5": "eadfbcb51bb48afc27d2e2da163e744d"
-            },
-            "music": {
-                "md5": "42374028635e471eeab45872e2125eb3"
-            }
-        },
         "ENERGYSYNERGYMATRIX.Tanchiky.0": {
             "HD": {
                 "md5": "3e751095f2682dcb8e72d6e000522f1b"
@@ -9778,18 +9789,18 @@
                 "md5": "bf49d831ebe728322079f78aa62253a4"
             }
         },
-        "Random.SobremSilentroom.4": {
+        "Random.SobremSilentroom.5": {
             "HD": {
-                "md5": "719d0d98515c89969ae87e56af835ba9"
+                "md5": "b3e49e5a001f367e123c55cffabefe5c"
             },
             "IN": {
-                "md5": "2844eed1acf51e127152b6bc7c106bd2"
+                "md5": "95a51d49fd2f52d680220ee4b7395e39"
             },
             "EZ": {
-                "md5": "06e809e7652fa042b938aacabd7393c9"
+                "md5": "eadfbcb51bb48afc27d2e2da163e744d"
             },
             "music": {
-                "md5": "323bd859c55e61eb58aa840b8f546ab7"
+                "md5": "42374028635e471eeab45872e2125eb3"
             }
         },
         "Random.SobremSilentroom.2": {
@@ -9806,24 +9817,35 @@
                 "md5": "4ea2a86d0abc2c5fe6519d5b26f9b3a0"
             }
         },
-        "Lyrith迷宮リリス.ユメミド.0": {
+        "Random.SobremSilentroom.1": {
             "HD": {
-                "md5": "5b638be10e516c0694d4d895430d3305"
+                "md5": "fd1d9210de7cc5ee317b69a30cbb35f6"
             },
             "IN": {
-                "md5": "f8d092c8c6642da57490be93292a202b"
-            },
-            "AT": {
-                "md5": "bb5f63d8af3cc963fb8671ebb46ebba2"
+                "md5": "b0604a91ef162596af00a380007beb03"
             },
             "EZ": {
-                "md5": "d8c68de1eedf1b30b7f55d36ac41e2ca"
+                "md5": "268b03a5b4894e276e17229d8e1b9655"
             },
             "music": {
-                "md5": "3d54e1afbaff0884fcb0aeeb0e508237"
+                "md5": "ddc0e9f3f8463d2af8d6175c00e49c82"
+            }
+        },
+        "BreakThroughTheBarrier.lixound.0": {
+            "HD": {
+                "md5": "0fef73a21c6f604386b5eaef782eb2bc"
+            },
+            "IN": {
+                "md5": "2caea09e9ad440b903ccc9b784253e14"
+            },
+            "EZ": {
+                "md5": "1326f568e686d4977031eee4c493d2b7"
+            },
+            "music": {
+                "md5": "ae4d59c56e005f2a9895468c38dbc1a0"
             },
             "ill": {
-                "md5": "a7580e05f4ed01df30160377b5fe4379"
+                "md5": "f8a1a0496668f0fbbf2552f3a1fe1f6a"
             }
         },
         "祈-我ら神祖と共に歩む者なり-.光吉猛修VS穴山大輔VSKaiVS水野健治VS大国奏音.0": {
@@ -9846,28 +9868,98 @@
                 "md5": "c1e40397bd7a0dc56138e3b08ba76218"
             }
         },
-        "Random.SobremSilentroom.1": {
+        "Random.SobremSilentroom.4": {
             "HD": {
-                "md5": "fd1d9210de7cc5ee317b69a30cbb35f6"
+                "md5": "719d0d98515c89969ae87e56af835ba9"
             },
             "IN": {
-                "md5": "b0604a91ef162596af00a380007beb03"
+                "md5": "2844eed1acf51e127152b6bc7c106bd2"
             },
             "EZ": {
-                "md5": "268b03a5b4894e276e17229d8e1b9655"
+                "md5": "06e809e7652fa042b938aacabd7393c9"
             },
             "music": {
-                "md5": "ddc0e9f3f8463d2af8d6175c00e49c82"
+                "md5": "323bd859c55e61eb58aa840b8f546ab7"
+            }
+        },
+        "Random.SobremSilentroom.6": {
+            "HD": {
+                "md5": "575e6c0c723a4ead202e0eb09e4c3b8f"
+            },
+            "IN": {
+                "md5": "425e741380d1249f4386ea15069a12f7"
+            },
+            "EZ": {
+                "md5": "35d21d4395a1c4f0df20fe9c0c953f53"
+            },
+            "music": {
+                "md5": "2c355b11b242cb78bd6b0afc6466e316"
+            }
+        },
+        "Introduction": {
+            "EZ": {
+                "md5": "75a59c2d205d8809de9081729dd5a783"
+            }
+        },
+        "Random.SobremSilentroom.3": {
+            "HD": {
+                "md5": "9d242a7e6112f92e3160427e7dd6b89f"
+            },
+            "IN": {
+                "md5": "f8fd0235c6da0143b2053f9cff28e483"
+            },
+            "EZ": {
+                "md5": "4142a7e33aff60c2983527a9e716ec2f"
+            },
+            "music": {
+                "md5": "2a6505c2713e9ebfef5cda81538a38ef"
+            }
+        },
+        "Lyrith迷宮リリス.ユメミド.0": {
+            "HD": {
+                "md5": "5b638be10e516c0694d4d895430d3305"
+            },
+            "IN": {
+                "md5": "f8d092c8c6642da57490be93292a202b"
+            },
+            "AT": {
+                "md5": "bb5f63d8af3cc963fb8671ebb46ebba2"
+            },
+            "EZ": {
+                "md5": "d8c68de1eedf1b30b7f55d36ac41e2ca"
+            },
+            "music": {
+                "md5": "3d54e1afbaff0884fcb0aeeb0e508237"
+            },
+            "ill": {
+                "md5": "a7580e05f4ed01df30160377b5fe4379"
+            }
+        },
+        "Aleph0.LeaF.0": {
+            "HD": {
+                "md5": "bea318dad3b44d480340282e66893be9"
+            },
+            "IN": {
+                "md5": "1b2d24cadcfc7470a025bfb61bec87c3"
+            },
+            "EZ": {
+                "md5": "d07feb80bd012c606d5d438df15f3e10"
+            },
+            "music": {
+                "md5": "373e270f928f5b0fa2e621e1db950e36"
+            },
+            "ill": {
+                "md5": "fb830d549f9a389e3b685dc8f7d80720"
+            }
+        },
+        "WhatdoyouwantmorethanaHappyending.Apo11oHALOprogramft安月名莉子大瀬良あい_EZ": {
+            "ill": {
+                "md5": "f89e2345e9525197e6b3e244c9fc1dc7"
             }
         },
         "WhatdoyouwantmorethanaHappyending.Apo11oHALOprogramft安月名莉子大瀬良あい_AT": {
             "ill": {
                 "md5": "3d05c24e01ec7269406cf8605db584e7"
-            }
-        },
-        "WhatdoyouwantmorethanaHappyending.Apo11oHALOprogramft安月名莉子大瀬良あい_EZ": {
-            "ill": {
-                "md5": "71d8645c48f7c3b740222d22c1dada56"
             }
         },
         "WhatdoyouwantmorethanaHappyending.Apo11oHALOprogramft安月名莉子大瀬良あい_HD": {
